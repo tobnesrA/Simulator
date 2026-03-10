@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escape from Fire - Minecraft Map</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🔥 Escape from Fire 🔥</h1>
+            <div class="nav-buttons">
+                <button class="nav-btn" onclick="scrollToSection('home')">Home</button>
+                <button class="nav-btn" onclick="scrollToSection('about')">About</button>
+                <button class="nav-btn" onclick="scrollToSection('gallery')">Gallery</button>
+                <button class="nav-btn" onclick="scrollToSection('comments')">Comments</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>ESCAPE FROM FIRE</h2>
+            <p>A Thrilling Minecraft Adventure Map</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('about')">Learn More</button>
+                <button class="btn btn-secondary" onclick="showAlert('Game coming soon!')">Play Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About the Game</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Overview</h3>
+                    <p>The game "Escape from Fire" is a map in Minecraft where the player will need to escape from dangerous situations in different locations for a while.</p>
+                    
+                    <h3>8 Different Apocalypses</h3>
+                    <p>The map shows 8 different moments with different apocalypses such as fire, earthquake and even robbery of bandits. Each level presents unique challenges that will test your skills and decision-making abilities.</p>
+                    
+                    <h3>Survival Challenge</h3>
+                    <p>The player will have to survive all the difficulties in a short period of time. If it fails with the first one, the player will repeat until he can escape. With each level, the game will be more and more difficult and you will have to connect all the skills and knowledge to be able to survive.</p>
+                    
+                    <h3>Real-Life Learning</h3>
+                    <p>The knowledge gained in the game can help you experience it in reality. That's why we advise you to play for your own future and survival.</p>
+                    
+                    <h3>Ready for Adventure?</h3>
+                    <p>Immerse yourself in beautiful locations and ask yourself - are you so safe?</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h4>8</h4>
+                        <p>Apocalypse Scenarios</p>
+                    </div>
+                    <div class="stat">
+                        <h4>∞</h4>
+                        <p>Replay Value</p>
+                    </div>
+                    <div class="stat">
+                        <h4>🎮</h4>
+                        <p>Ultimate Challenge</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <p class="gallery-subtitle">Screenshots from Escape from Fire</p>
+            <div class="gallery-grid">
+                <div class="gallery-item-wrapper">
+                    <div class="gallery-item">
+                        <img src="image1.png" alt="Mansion Escape - Survive the Estate">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>🏚️ The Burning Mansion</h4>
+                        <p>Escape from the grand mansion as fire spreads through every corner. Navigate through multiple floors and find your way to safety before everything crumbles.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-wrapper">
+                    <div class="gallery-item">
+                        <img src="image2.png" alt="Earthquake Tutorial - Learn the Basics">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>🌍 Earthquake Survival Guide</h4>
+                        <p>Master the mechanics of survival in this tutorial scenario. Learn how to navigate dangerous terrain and use your resources wisely to escape natural disasters.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item placeholder">
+                    <p>📸 Coming Soon</p>
+                </div>
+                <div class="gallery-item placeholder">
+                    <p>📸 Coming Soon</p>
+                </div>
+                <div class="gallery-item placeholder">
+                    <p>📸 Coming Soon</p>
+                </div>
+                <div class="gallery-item placeholder">
+                    <p>📸 Coming Soon</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comments Section -->
+    <section id="comments" class="comments">
+        <div class="container">
+            <h2>Player Comments</h2>
+            <div class="comments-form">
+                <h3>Share Your Experience</h3>
+                <form onsubmit="addComment(event)">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <textarea id="comment" placeholder="Share your thoughts about the game..." required></textarea>
+                    <button type="submit" class="btn btn-primary">Post Comment</button>
+                </form>
+            </div>
+            <div class="comments-list" id="commentsList">
+                <div class="comment-item" data-comment-id="1">
+                    <div class="comment-header">
+                        <h4>Player</h4>
+                        <span class="comment-date">Today</span>
+                    </div>
+                    <p>Amazing map! The apocalypse scenarios are so creative and challenging.</p>
+                    <button class="reply-btn" onclick="toggleReplyForm(1)">💬 Reply</button>
+                    <div class="replies-section" id="replies-1"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Escape from Fire - Minecraft Edition. All rights reserved.</p>
+            <p>Built with ❤️ for Minecraft enthusiasts</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
